@@ -5,4 +5,4 @@ NSR-AIR-001,NSR-SVC-001,Aircraft capacity,TBD,Resource assumption,PDR reconstruc
 NSR-OPS-001,NSR-SVC-001,Mission coordination,1 logical service,Concept,PDR reconstruction
 NSR-OBS-001,NSR-AIR-001,Environmental sensing function,TBD,Four variables,PDR reconstruction
 NSR-SUP-001,NSR-SVC-001,Replenishment function,1 logical service,Concept,PDR reconstruction
-NSR-XFR-001,NSR-AIR-001,External sling,1 primary method,IF-05,PDR reconstruction
+NSR-XFR-002,NSR-AIR-001,Deck landing (CT-01),1 primary method,IF-05,Proposed
